@@ -6,30 +6,12 @@
   "russia_reserve": 200,
   "russia": 2106,
   "vless": 300,
-  "vmess": 298,
+  "vmess": 271,
   "trojan": 300,
   "ss": 300,
   "top": [
     {
-      "name": "🔥 TOP-1 🇺🇸 · Wi-Fi · Reality · 17ms ⭐",
-      "proto": "vless",
-      "cc": "US",
-      "ms": 17,
-      "tag": "Wi-Fi",
-      "type": "Reality",
-      "stable": true
-    },
-    {
-      "name": "🔥 TOP-2 🇺🇸 · Wi-Fi · Reality · 12ms ⭐",
-      "proto": "vless",
-      "cc": "US",
-      "ms": 12,
-      "tag": "Wi-Fi",
-      "type": "Reality",
-      "stable": true
-    },
-    {
-      "name": "🔥 TOP-3 🇺🇸 · Wi-Fi · Reality · 38ms ⭐",
+      "name": "🔥 TOP-1 🇺🇸 · Wi-Fi · Reality · 38ms ⭐",
       "proto": "vless",
       "cc": "US",
       "ms": 38,
@@ -38,7 +20,16 @@
       "stable": true
     },
     {
-      "name": "🔥 TOP-4 🇺🇸 · Wi-Fi · Reality · 37ms ⭐",
+      "name": "🔥 TOP-2 🇺🇸 · Wi-Fi · Reality · 39ms ⭐",
+      "proto": "vless",
+      "cc": "US",
+      "ms": 39,
+      "tag": "Wi-Fi",
+      "type": "Reality",
+      "stable": true
+    },
+    {
+      "name": "🔥 TOP-3 🇺🇸 · Wi-Fi · Reality · 37ms ⭐",
       "proto": "vless",
       "cc": "US",
       "ms": 37,
@@ -47,16 +38,16 @@
       "stable": true
     },
     {
-      "name": "🔥 TOP-5 🇺🇸 · Wi-Fi · Reality · 21ms ⭐",
+      "name": "🔥 TOP-4 🇺🇸 · Wi-Fi · Reality · 47ms ⭐",
       "proto": "vless",
       "cc": "US",
-      "ms": 21,
+      "ms": 47,
       "tag": "Wi-Fi",
       "type": "Reality",
       "stable": true
     },
     {
-      "name": "🔥 TOP-6 🇺🇸 · Wi-Fi · Reality · 52ms ⭐",
+      "name": "🔥 TOP-5 🇺🇸 · Wi-Fi · Reality · 52ms ⭐",
       "proto": "vless",
       "cc": "US",
       "ms": 52,
@@ -65,28 +56,37 @@
       "stable": true
     },
     {
-      "name": "🔥 TOP-7 🇺🇸 · Wi-Fi · Reality · 50ms ⭐",
+      "name": "🔥 TOP-6 🇺🇸 · Wi-Fi · Reality · 46ms ⭐",
       "proto": "vless",
       "cc": "US",
-      "ms": 50,
+      "ms": 46,
       "tag": "Wi-Fi",
       "type": "Reality",
       "stable": true
     },
     {
-      "name": "🔥 TOP-8 🇺🇸 · Wi-Fi · Reality · 50ms ⭐",
+      "name": "🔥 TOP-7 🇺🇸 · Wi-Fi · Reality · 57ms ⭐",
       "proto": "vless",
       "cc": "US",
-      "ms": 50,
+      "ms": 57,
       "tag": "Wi-Fi",
       "type": "Reality",
       "stable": true
     },
     {
-      "name": "🔥 TOP-9 🇺🇸 · Wi-Fi · Reality · 44ms ⭐",
+      "name": "🔥 TOP-8 🇺🇸 · Wi-Fi · Reality · 54ms ⭐",
       "proto": "vless",
       "cc": "US",
-      "ms": 44,
+      "ms": 54,
+      "tag": "Wi-Fi",
+      "type": "Reality",
+      "stable": true
+    },
+    {
+      "name": "🔥 TOP-9 🇺🇸 · Wi-Fi · Reality · 47ms ⭐",
+      "proto": "vless",
+      "cc": "US",
+      "ms": 47,
       "tag": "Wi-Fi",
       "type": "Reality",
       "stable": true
@@ -101,7 +101,7 @@
       "stable": true
     }
   ],
-  "working": 1740,
+  "working": 1744,
   "openvpn": 30,
-  "updated": "02.12.2026 08:47 МСК"
+  "updated": "02.12.2026 12:09 МСК"
 }
