@@ -4,104 +4,104 @@
   "russia_mobile": 85,
   "russia_wifi": 200,
   "russia_reserve": 200,
-  "russia": 1415,
+  "russia": 1523,
   "vless": 300,
   "vmess": 300,
   "trojan": 279,
   "ss": 300,
   "top": [
     {
-      "name": "🔥 TOP-1 🇭🇰 · Wi-Fi · Reality · 128ms ⭐",
-      "proto": "vless",
-      "cc": "HK",
-      "ms": 128,
-      "tag": "Wi-Fi",
-      "type": "Reality",
-      "stable": true
-    },
-    {
-      "name": "🔥 TOP-2 🇭🇰 · Wi-Fi · Reality · 127ms ⭐",
-      "proto": "vless",
-      "cc": "HK",
-      "ms": 127,
-      "tag": "Wi-Fi",
-      "type": "Reality",
-      "stable": true
-    },
-    {
-      "name": "🔥 TOP-3 🇭🇰 · Wi-Fi · Reality · 139ms ⭐",
-      "proto": "vless",
-      "cc": "HK",
-      "ms": 139,
-      "tag": "Wi-Fi",
-      "type": "Reality",
-      "stable": true
-    },
-    {
-      "name": "🔥 TOP-4 🇭🇰 · Wi-Fi · Reality · 128ms ⭐",
-      "proto": "vless",
-      "cc": "HK",
-      "ms": 128,
-      "tag": "Wi-Fi",
-      "type": "Reality",
-      "stable": true
-    },
-    {
-      "name": "🔥 TOP-5 🇭🇰 · Wi-Fi · Reality · 139ms ⭐",
-      "proto": "vless",
-      "cc": "HK",
-      "ms": 139,
-      "tag": "Wi-Fi",
-      "type": "Reality",
-      "stable": true
-    },
-    {
-      "name": "🔥 TOP-6 🇭🇰 · Wi-Fi · Reality · 131ms ⭐",
-      "proto": "vless",
-      "cc": "HK",
-      "ms": 131,
-      "tag": "Wi-Fi",
-      "type": "Reality",
-      "stable": true
-    },
-    {
-      "name": "🔥 TOP-7 🇭🇰 · Wi-Fi · Reality · 122ms ⭐",
-      "proto": "vless",
-      "cc": "HK",
-      "ms": 122,
-      "tag": "Wi-Fi",
-      "type": "Reality",
-      "stable": true
-    },
-    {
-      "name": "🔥 TOP-8 🇺🇸 · Wi-Fi · Reality · 72ms ⭐",
+      "name": "🔥 TOP-1 🇺🇸 · Wi-Fi · Reality · 33ms ⭐",
       "proto": "vless",
       "cc": "US",
-      "ms": 72,
+      "ms": 33,
       "tag": "Wi-Fi",
       "type": "Reality",
       "stable": true
     },
     {
-      "name": "🔥 TOP-9 🇵🇱 · Wi-Fi · Reality · 111ms ⭐",
-      "proto": "vless",
-      "cc": "PL",
-      "ms": 111,
-      "tag": "Wi-Fi",
-      "type": "Reality",
-      "stable": true
-    },
-    {
-      "name": "🔥 TOP-10 🇭🇰 · Wi-Fi · Reality · 165ms ⭐",
+      "name": "🔥 TOP-2 🇭🇰 · Wi-Fi · Reality · 149ms ⭐",
       "proto": "vless",
       "cc": "HK",
-      "ms": 165,
+      "ms": 149,
       "tag": "Wi-Fi",
+      "type": "Reality",
+      "stable": true
+    },
+    {
+      "name": "🔥 TOP-3 🇭🇰 · Wi-Fi · Reality · 168ms ⭐",
+      "proto": "vless",
+      "cc": "HK",
+      "ms": 168,
+      "tag": "Wi-Fi",
+      "type": "Reality",
+      "stable": true
+    },
+    {
+      "name": "🔥 TOP-4 🇭🇰 · Wi-Fi · Reality · 162ms ⭐",
+      "proto": "vless",
+      "cc": "HK",
+      "ms": 162,
+      "tag": "Wi-Fi",
+      "type": "Reality",
+      "stable": true
+    },
+    {
+      "name": "🔥 TOP-5 🇭🇰 · Wi-Fi · Reality · 160ms ⭐",
+      "proto": "vless",
+      "cc": "HK",
+      "ms": 160,
+      "tag": "Wi-Fi",
+      "type": "Reality",
+      "stable": true
+    },
+    {
+      "name": "🔥 TOP-6 🇭🇰 · Wi-Fi · Reality · 160ms ⭐",
+      "proto": "vless",
+      "cc": "HK",
+      "ms": 160,
+      "tag": "Wi-Fi",
+      "type": "Reality",
+      "stable": true
+    },
+    {
+      "name": "🔥 TOP-7 🇭🇰 · Wi-Fi · Reality · 167ms ⭐",
+      "proto": "vless",
+      "cc": "HK",
+      "ms": 167,
+      "tag": "Wi-Fi",
+      "type": "Reality",
+      "stable": true
+    },
+    {
+      "name": "🔥 TOP-8 🇭🇰 · Wi-Fi · Reality · 161ms ⭐",
+      "proto": "vless",
+      "cc": "HK",
+      "ms": 161,
+      "tag": "Wi-Fi",
+      "type": "Reality",
+      "stable": true
+    },
+    {
+      "name": "🔥 TOP-9 🇺🇸 · Wi-Fi · Reality · 12ms ⭐",
+      "proto": "vless",
+      "cc": "US",
+      "ms": 12,
+      "tag": "Wi-Fi",
+      "type": "Reality",
+      "stable": true
+    },
+    {
+      "name": "🔥 TOP-10 🇬🇧 · Reserve · Reality · 103ms ⭐",
+      "proto": "vless",
+      "cc": "GB",
+      "ms": 103,
+      "tag": "Reserve",
       "type": "Reality",
       "stable": true
     }
   ],
-  "working": 1157,
+  "working": 1337,
   "openvpn": 30,
-  "updated": "04.12.2026 22:46 МСК"
+  "updated": "05.12.2026 01:32 МСК"
 }
