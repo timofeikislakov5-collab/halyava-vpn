@@ -4,17 +4,17 @@
   "russia_mobile": 82,
   "russia_wifi": 200,
   "russia_reserve": 200,
-  "russia": 1676,
+  "russia": 1675,
   "vless": 300,
   "vmess": 300,
   "trojan": 300,
   "ss": 300,
   "top": [
     {
-      "name": "🔥 TOP-1 🇳🇱 · Wi-Fi · Reality · 89ms ⭐",
+      "name": "🔥 TOP-1 🇳🇱 · Wi-Fi · Reality · 90ms ⭐",
       "proto": "vless",
       "cc": "NL",
-      "ms": 89,
+      "ms": 90,
       "tag": "Wi-Fi",
       "type": "Reality",
       "stable": true
@@ -38,19 +38,19 @@
       "stable": true
     },
     {
-      "name": "🔥 TOP-4 🇭🇰 · Wi-Fi · Reality · 122ms ⭐",
+      "name": "🔥 TOP-4 🇭🇰 · Wi-Fi · Reality · 127ms ⭐",
       "proto": "vless",
       "cc": "HK",
-      "ms": 122,
+      "ms": 127,
       "tag": "Wi-Fi",
       "type": "Reality",
       "stable": true
     },
     {
-      "name": "🔥 TOP-5 🇭🇰 · Wi-Fi · Reality · 122ms ⭐",
+      "name": "🔥 TOP-5 🇭🇰 · Wi-Fi · Reality · 131ms ⭐",
       "proto": "vless",
       "cc": "HK",
-      "ms": 122,
+      "ms": 131,
       "tag": "Wi-Fi",
       "type": "Reality",
       "stable": true
@@ -65,19 +65,19 @@
       "stable": true
     },
     {
-      "name": "🔥 TOP-7 🇭🇰 · Wi-Fi · Reality · 127ms ⭐",
+      "name": "🔥 TOP-7 🇭🇰 · Wi-Fi · Reality · 129ms ⭐",
       "proto": "vless",
       "cc": "HK",
-      "ms": 127,
+      "ms": 129,
       "tag": "Wi-Fi",
       "type": "Reality",
       "stable": true
     },
     {
-      "name": "🔥 TOP-8 🇭🇰 · Wi-Fi · Reality · 130ms ⭐",
+      "name": "🔥 TOP-8 🇭🇰 · Wi-Fi · Reality · 125ms ⭐",
       "proto": "vless",
       "cc": "HK",
-      "ms": 130,
+      "ms": 125,
       "tag": "Wi-Fi",
       "type": "Reality",
       "stable": true
@@ -92,16 +92,16 @@
       "stable": true
     },
     {
-      "name": "🔥 TOP-10 🇫🇷 · Wi-Fi · Reality · 98ms ⭐",
+      "name": "🔥 TOP-10 🇪🇸 · Wi-Fi · Reality · 96ms ⭐",
       "proto": "vless",
-      "cc": "FR",
-      "ms": 98,
+      "cc": "ES",
+      "ms": 96,
       "tag": "Wi-Fi",
       "type": "Reality",
       "stable": true
     }
   ],
-  "working": 1370,
+  "working": 1354,
   "openvpn": 30,
-  "updated": "04.12.2026 05:53 МСК"
+  "updated": "04.12.2026 07:53 МСК"
 }
