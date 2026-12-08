@@ -1,9 +1,15 @@
 #profile-title: Halyava VPN · Whitelist
 #profile-update-interval: 3
-#Updated: 08.12.2026 22:43 MSK, servers: 5
+#Updated: 09.12.2026 01:34 MSK, servers: 11
 #🔥 TOP — best now · ⚡ fast · ⭐ stable · ✅ working · ☁️ via CDN · 📱 whitelist · 🟡 unchecked
-vless://ada7e824-5efe-46f9-bbe9-0568f7798800@h1.werfad.online:443?encryption=none&security=tls&sni=h1.werfad.online&type=ws&path=%2Fws%2Fek7Qp2mZ&fp=edge#%E2%9C%85%20%F0%9F%87%B7%F0%9F%87%BA%20%C2%B7%20Whitelist%20%C2%B7%20VLESS%20%C2%B7%20365ms
-vless://ada7e824-5efe-46f9-bbe9-0568f7798800@h1.werfad.online:443?encryption=none&security=tls&sni=h1.werfad.online&type=ws&path=%2Fws%2Fek7Qp2mZ&fp=firefox#%E2%9C%85%20%F0%9F%87%B7%F0%9F%87%BA%20%C2%B7%20Whitelist%20%C2%B7%20VLESS%20%C2%B7%20373ms
-vless://ada7e824-5efe-46f9-bbe9-0568f7798800@h1.werfad.online:443?encryption=none&security=tls&sni=h1.werfad.online&type=ws&path=%2Fws%2Fek7Qp2mZ&fp=ios#%E2%9C%85%20%F0%9F%87%B7%F0%9F%87%BA%20%C2%B7%20Whitelist%20%C2%B7%20VLESS%20%C2%B7%20367ms
-vless://ada7e824-5efe-46f9-bbe9-0568f7798800@h1.werfad.online:443?encryption=none&security=tls&sni=h1.werfad.online&type=ws&path=%2Fws%2Fek7Qp2mZ&fp=android#%E2%9C%85%20%F0%9F%87%B7%F0%9F%87%BA%20%C2%B7%20Whitelist%20%C2%B7%20VLESS%20%C2%B7%20366ms
-vless://ada7e824-5efe-46f9-bbe9-0568f7798800@h1.werfad.online:443?encryption=none&security=tls&sni=h1.werfad.online&type=ws&path=%2Fws%2Fek7Qp2mZ&fp=chrome#%E2%9C%85%20%F0%9F%87%B7%F0%9F%87%BA%20%C2%B7%20Whitelist%20%C2%B7%20VLESS%20%C2%B7%20368ms
+vless://e7cfc7af-3551-4126-ad91-ad6455d4d595@84.23.55.108:443?type=grpc&security=tls&sni=cdn.juk.su&serviceName=grpc&fp=firefox#%E2%9A%A1%20%F0%9F%87%B7%F0%9F%87%BA%20%C2%B7%20Whitelist%20%C2%B7%20VLESS%20%C2%B7%20134ms
+vless://e7cfc7af-3551-4126-ad91-ad6455d4d595@84.23.55.108:443?type=grpc&security=tls&sni=cdn.juk.su&serviceName=grpc&fp=qq#%E2%9A%A1%20%F0%9F%87%B7%F0%9F%87%BA%20%C2%B7%20Whitelist%20%C2%B7%20VLESS%20%C2%B7%20129ms
+vless://e7cfc7af-3551-4126-ad91-ad6455d4d595@84.23.55.108:443?security=tls&sni=cdn.juk.su&alpn=h2&type=grpc&serviceName=grpc&fp=qq#%E2%9A%A1%20%F0%9F%87%B7%F0%9F%87%BA%20%C2%B7%20Whitelist%20%C2%B7%20VLESS%20%C2%B7%20133ms
+vless://e7cfc7af-3551-4126-ad91-ad6455d4d595@84.23.55.108:443?security=tls&sni=cdn.juk.su&alpn=h2&type=grpc&serviceName=grpc&fp=safari#%E2%9A%A1%20%F0%9F%87%B7%F0%9F%87%BA%20%C2%B7%20Whitelist%20%C2%B7%20VLESS%20%C2%B7%20131ms
+vless://e7cfc7af-3551-4126-ad91-ad6455d4d595@84.23.55.108:443?type=grpc&security=tls&sni=cdn.juk.su&serviceName=grpc&fp=ios#%E2%9A%A1%20%F0%9F%87%B7%F0%9F%87%BA%20%C2%B7%20Whitelist%20%C2%B7%20VLESS%20%C2%B7%20131ms
+vless://e7cfc7af-3551-4126-ad91-ad6455d4d595@84.23.55.108:443?security=tls&sni=cdn.juk.su&alpn=h2&type=grpc&serviceName=grpc&fp=firefox#%E2%9C%85%20%F0%9F%87%B7%F0%9F%87%BA%20%C2%B7%20Whitelist%20%C2%B7%20VLESS%20%C2%B7%20158ms
+vless://e7cfc7af-3551-4126-ad91-ad6455d4d595@84.23.55.108:443?security=tls&sni=cdn.juk.su&alpn=h2&type=grpc&serviceName=grpc&fp=ios#%E2%9C%85%20%F0%9F%87%B7%F0%9F%87%BA%20%C2%B7%20Whitelist%20%C2%B7%20VLESS%20%C2%B7%20159ms
+vless://e7cfc7af-3551-4126-ad91-ad6455d4d595@84.23.55.108:443?type=grpc&security=tls&sni=cdn.juk.su&serviceName=grpc&fp=chrome#%E2%9C%85%20%F0%9F%87%B7%F0%9F%87%BA%20%C2%B7%20Whitelist%20%C2%B7%20VLESS%20%C2%B7%20150ms
+vless://e7cfc7af-3551-4126-ad91-ad6455d4d595@84.23.55.108:443?type=grpc&security=tls&sni=cdn.juk.su&serviceName=grpc&fp=safari#%E2%9C%85%20%F0%9F%87%B7%F0%9F%87%BA%20%C2%B7%20Whitelist%20%C2%B7%20VLESS%20%C2%B7%20160ms
+vless://e7cfc7af-3551-4126-ad91-ad6455d4d595@84.23.55.108:443?security=tls&sni=cdn.juk.su&alpn=h2&type=grpc&serviceName=grpc&fp=edge#%E2%9C%85%20%F0%9F%87%B7%F0%9F%87%BA%20%C2%B7%20Whitelist%20%C2%B7%20VLESS%20%C2%B7%20195ms
+hysteria2://6c1d09e4-776e-43fd-99b6-ce7fec83f073@189.74.114.195:54183?sni=api.nevelport.top&fp=firefox&alpn=h3#%F0%9F%93%B1%20%F0%9F%87%B7%F0%9F%87%BA%20%C2%B7%20Whitelist%20%C2%B7%20Hy2
