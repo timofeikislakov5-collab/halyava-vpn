@@ -1,6 +1,9 @@
 #profile-title: Halyava VPN · Whitelist
 #profile-update-interval: 3
-#Updated: 08.12.2026 19:41 MSK, servers: 2
+#Updated: 08.12.2026 22:43 MSK, servers: 5
 #🔥 TOP — best now · ⚡ fast · ⭐ stable · ✅ working · ☁️ via CDN · 📱 whitelist · 🟡 unchecked
-hysteria2://884efe47-5ae1-4a41-9353-a348fd884342@189.74.114.163:54183?sni=api.nevelport.top#%F0%9F%93%B1%20%F0%9F%87%B7%F0%9F%87%BA%20%C2%B7%20Whitelist%20%C2%B7%20Hy2
-hysteria2://a1747f76-ec40-4d5b-b5c8-7591899c9c30@189.74.114.163:54183?sni=api.nevelport.top&fp=firefox&alpn=h3#%F0%9F%93%B1%20%F0%9F%87%B7%F0%9F%87%BA%20%C2%B7%20Whitelist%20%C2%B7%20Hy2
+vless://ada7e824-5efe-46f9-bbe9-0568f7798800@h1.werfad.online:443?encryption=none&security=tls&sni=h1.werfad.online&type=ws&path=%2Fws%2Fek7Qp2mZ&fp=edge#%E2%9C%85%20%F0%9F%87%B7%F0%9F%87%BA%20%C2%B7%20Whitelist%20%C2%B7%20VLESS%20%C2%B7%20365ms
+vless://ada7e824-5efe-46f9-bbe9-0568f7798800@h1.werfad.online:443?encryption=none&security=tls&sni=h1.werfad.online&type=ws&path=%2Fws%2Fek7Qp2mZ&fp=firefox#%E2%9C%85%20%F0%9F%87%B7%F0%9F%87%BA%20%C2%B7%20Whitelist%20%C2%B7%20VLESS%20%C2%B7%20373ms
+vless://ada7e824-5efe-46f9-bbe9-0568f7798800@h1.werfad.online:443?encryption=none&security=tls&sni=h1.werfad.online&type=ws&path=%2Fws%2Fek7Qp2mZ&fp=ios#%E2%9C%85%20%F0%9F%87%B7%F0%9F%87%BA%20%C2%B7%20Whitelist%20%C2%B7%20VLESS%20%C2%B7%20367ms
+vless://ada7e824-5efe-46f9-bbe9-0568f7798800@h1.werfad.online:443?encryption=none&security=tls&sni=h1.werfad.online&type=ws&path=%2Fws%2Fek7Qp2mZ&fp=android#%E2%9C%85%20%F0%9F%87%B7%F0%9F%87%BA%20%C2%B7%20Whitelist%20%C2%B7%20VLESS%20%C2%B7%20366ms
+vless://ada7e824-5efe-46f9-bbe9-0568f7798800@h1.werfad.online:443?encryption=none&security=tls&sni=h1.werfad.online&type=ws&path=%2Fws%2Fek7Qp2mZ&fp=chrome#%E2%9C%85%20%F0%9F%87%B7%F0%9F%87%BA%20%C2%B7%20Whitelist%20%C2%B7%20VLESS%20%C2%B7%20368ms
