@@ -1,107 +1,107 @@
 {
   "all": 500,
-  "russia_white": 97,
-  "russia_mobile": 109,
+  "russia_white": 75,
+  "russia_mobile": 150,
   "russia_wifi": 200,
-  "russia_reserve": 45,
-  "russia": 534,
+  "russia_reserve": 161,
+  "russia": 3535,
   "vless": 300,
-  "vmess": 276,
-  "trojan": 274,
+  "vmess": 275,
+  "trojan": 276,
   "ss": 300,
   "top": [
     {
-      "name": "🔥 TOP-1 🇺🇸 · Mobile · VLESS · 13ms ⭐",
+      "name": "🔥 TOP-1 🇰🇿 · Wi-Fi · VLESS · 16ms ⭐",
       "proto": "vless",
-      "cc": "US",
-      "ms": 13,
-      "tag": "Mobile",
+      "cc": "KZ",
+      "ms": 16,
+      "tag": "Wi-Fi",
       "type": "VLESS",
       "stable": true
     },
     {
-      "name": "🔥 TOP-2 🇺🇸 · Wi-Fi · VLESS · 15ms ⭐",
+      "name": "🔥 TOP-2 🇺🇸 · Wi-Fi · VLESS · 14ms ⭐",
       "proto": "vless",
       "cc": "US",
+      "ms": 14,
+      "tag": "Wi-Fi",
+      "type": "VLESS",
+      "stable": true
+    },
+    {
+      "name": "🔥 TOP-3 🇺🇸 · Wi-Fi · VLESS · 19ms ⭐",
+      "proto": "vless",
+      "cc": "US",
+      "ms": 19,
+      "tag": "Wi-Fi",
+      "type": "VLESS",
+      "stable": true
+    },
+    {
+      "name": "🔥 TOP-4 🇺🇦 · Wi-Fi · VLESS · 15ms ⭐",
+      "proto": "vless",
+      "cc": "UA",
       "ms": 15,
       "tag": "Wi-Fi",
       "type": "VLESS",
       "stable": true
     },
     {
-      "name": "🔥 TOP-3 🇺🇸 · Wi-Fi · VLESS · 15ms ⭐",
+      "name": "🔥 TOP-5 🇺🇸 · Wi-Fi · VLESS · 8ms ⭐",
+      "proto": "vless",
+      "cc": "US",
+      "ms": 8,
+      "tag": "Wi-Fi",
+      "type": "VLESS",
+      "stable": true
+    },
+    {
+      "name": "🔥 TOP-6 🇭🇰 · Wi-Fi · VLESS · 18ms ⭐",
+      "proto": "vless",
+      "cc": "HK",
+      "ms": 18,
+      "tag": "Wi-Fi",
+      "type": "VLESS",
+      "stable": true
+    },
+    {
+      "name": "🔥 TOP-7 🇺🇸 · Wi-Fi · VLESS · 10ms ⭐",
+      "proto": "vless",
+      "cc": "US",
+      "ms": 10,
+      "tag": "Wi-Fi",
+      "type": "VLESS",
+      "stable": true
+    },
+    {
+      "name": "🔥 TOP-8 🇺🇸 · Wi-Fi · VLESS · 18ms ⭐",
+      "proto": "vless",
+      "cc": "US",
+      "ms": 18,
+      "tag": "Wi-Fi",
+      "type": "VLESS",
+      "stable": true
+    },
+    {
+      "name": "🔥 TOP-9 🇺🇦 · Wi-Fi · VLESS · 19ms ⭐",
+      "proto": "vless",
+      "cc": "UA",
+      "ms": 19,
+      "tag": "Wi-Fi",
+      "type": "VLESS",
+      "stable": true
+    },
+    {
+      "name": "🔥 TOP-10 🇺🇸 · Wi-Fi · VLESS · 15ms ⭐",
       "proto": "vless",
       "cc": "US",
       "ms": 15,
       "tag": "Wi-Fi",
       "type": "VLESS",
-      "stable": true
-    },
-    {
-      "name": "🔥 TOP-4 🇺🇸 · Wi-Fi · VLESS · 15ms ⭐",
-      "proto": "vless",
-      "cc": "US",
-      "ms": 15,
-      "tag": "Wi-Fi",
-      "type": "VLESS",
-      "stable": true
-    },
-    {
-      "name": "🔥 TOP-5 🇺🇸 · Wi-Fi · VLESS · 26ms ⭐",
-      "proto": "vless",
-      "cc": "US",
-      "ms": 26,
-      "tag": "Wi-Fi",
-      "type": "VLESS",
-      "stable": true
-    },
-    {
-      "name": "🔥 TOP-6 🇺🇸 · Wi-Fi · VLESS · 30ms ⭐",
-      "proto": "vless",
-      "cc": "US",
-      "ms": 30,
-      "tag": "Wi-Fi",
-      "type": "VLESS",
-      "stable": true
-    },
-    {
-      "name": "🔥 TOP-7 🇺🇸 · Wi-Fi · VLESS · 38ms ⭐",
-      "proto": "vless",
-      "cc": "US",
-      "ms": 38,
-      "tag": "Wi-Fi",
-      "type": "VLESS",
-      "stable": true
-    },
-    {
-      "name": "🔥 TOP-8 🇺🇸 · Wi-Fi · VLESS · 30ms ⭐",
-      "proto": "vless",
-      "cc": "US",
-      "ms": 30,
-      "tag": "Wi-Fi",
-      "type": "VLESS",
-      "stable": true
-    },
-    {
-      "name": "🔥 TOP-9 🇷🇺 · Whitelist · VLESS · 139ms ⭐",
-      "proto": "vless",
-      "cc": "RU",
-      "ms": 139,
-      "tag": "Whitelist",
-      "type": "VLESS",
-      "stable": true
-    },
-    {
-      "name": "🔥 TOP-10 🇺🇸 · Mobile · Reality · 274ms ⭐",
-      "proto": "vless",
-      "cc": "US",
-      "ms": 274,
-      "tag": "Mobile",
-      "type": "Reality",
       "stable": true
     }
   ],
-  "working": 483,
+  "working": 3474,
   "openvpn": 30,
-  "updated": "11.12.2026 05:24 МСК"
+  "updated": "11.12.2026 08:17 МСК"
 }
