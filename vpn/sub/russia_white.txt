@@ -1,5 +1,14 @@
 #profile-title: Halyava VPN · Whitelist
 #profile-update-interval: 3
-#Updated: 26.12.2026 13:35 MSK, servers: 0
+#Updated: 26.12.2026 20:50 MSK, servers: 10
 #🔥 TOP — best now · ⚡ fast · ⭐ stable · ✅ working · ☁️ via CDN · 📱 whitelist · 🟡 unchecked
-
+vless://028b845e-4c42-42e2-a353-646dd7a614ec@185.86.145.183:11451?security=reality&sni=passport.yandex.ru&pbk=kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10&sid=f28145401b4f633a&type=xhttp&path=%2F&mode=auto&extra=null&fp=safari#%E2%9C%85%20%F0%9F%87%B7%F0%9F%87%BA%20%C2%B7%20Whitelist%20%C2%B7%20Reality%20%C2%B7%20158ms
+vless://028b845e-4c42-42e2-a353-646dd7a614ec@185.86.145.183:11451?security=reality&sni=passport.yandex.ru&pbk=kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10&sid=f28145401b4f633a&type=xhttp&path=%2F&mode=auto&extra=null&fp=android#%E2%9C%85%20%F0%9F%87%B7%F0%9F%87%BA%20%C2%B7%20Whitelist%20%C2%B7%20Reality%20%C2%B7%20160ms
+vless://028b845e-4c42-42e2-a353-646dd7a614ec@185.86.145.183:11451?security=reality&sni=passport.yandex.ru&pbk=kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10&sid=f28145401b4f633a&type=xhttp&path=%2F&mode=auto&extra=null&fp=edge#%E2%9C%85%20%F0%9F%87%B7%F0%9F%87%BA%20%C2%B7%20Whitelist%20%C2%B7%20Reality%20%C2%B7%20161ms
+vless://028b845e-4c42-42e2-a353-646dd7a614ec@185.86.145.183:11451?security=reality&sni=passport.yandex.ru&pbk=kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10&sid=f28145401b4f633a&type=xhttp&path=%2F&mode=auto&extra=null&fp=firefox#%E2%9C%85%20%F0%9F%87%B7%F0%9F%87%BA%20%C2%B7%20Whitelist%20%C2%B7%20Reality%20%C2%B7%20179ms
+vless://028b845e-4c42-42e2-a353-646dd7a614ec@185.86.145.183:11451?security=reality&sni=passport.yandex.ru&pbk=kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10&sid=f28145401b4f633a&type=xhttp&path=%2F&mode=auto&extra=null&fp=qq#%E2%9C%85%20%F0%9F%87%B7%F0%9F%87%BA%20%C2%B7%20Whitelist%20%C2%B7%20Reality%20%C2%B7%20161ms
+vless://20527ec0-be39-40c4-8f23-e56e4a13aa00@loirepoint.top:443?type=tcp&security=reality&sni=seinepacket.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&flow=xtls-rprx-vision&fp=edge#%E2%9C%85%20%F0%9F%87%B7%F0%9F%87%BA%20%C2%B7%20Whitelist%20%C2%B7%20Reality%20%C2%B7%20231ms
+vless://20527ec0-be39-40c4-8f23-e56e4a13aa00@loirepoint.top:443?type=tcp&security=reality&sni=seinepacket.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&flow=xtls-rprx-vision&fp=firefox#%E2%9C%85%20%F0%9F%87%B7%F0%9F%87%BA%20%C2%B7%20Whitelist%20%C2%B7%20Reality%20%C2%B7%20232ms
+vless://20527ec0-be39-40c4-8f23-e56e4a13aa00@loirepoint.top:443?type=tcp&security=reality&sni=seinepacket.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&flow=xtls-rprx-vision&fp=qq#%E2%9C%85%20%F0%9F%87%B7%F0%9F%87%BA%20%C2%B7%20Whitelist%20%C2%B7%20Reality%20%C2%B7%20232ms
+vless://20527ec0-be39-40c4-8f23-e56e4a13aa00@loirepoint.top:443?type=tcp&security=reality&sni=seinepacket.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&flow=xtls-rprx-vision&fp=chrome#%E2%9C%85%20%F0%9F%87%B7%F0%9F%87%BA%20%C2%B7%20Whitelist%20%C2%B7%20Reality%20%C2%B7%20248ms
+vless://20527ec0-be39-40c4-8f23-e56e4a13aa00@loirepoint.top:443?type=tcp&security=reality&sni=seinepacket.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&flow=xtls-rprx-vision&fp=safari#%E2%9C%85%20%F0%9F%87%B7%F0%9F%87%BA%20%C2%B7%20Whitelist%20%C2%B7%20Reality%20%C2%B7%20244ms
