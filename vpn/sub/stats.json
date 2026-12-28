@@ -1,107 +1,107 @@
 {
   "all": 500,
-  "russia_white": 120,
-  "russia_mobile": 140,
-  "russia_wifi": 200,
-  "russia_reserve": 48,
-  "russia": 938,
+  "russia_white": 45,
+  "russia_mobile": 112,
+  "russia_wifi": 121,
+  "russia_reserve": 36,
+  "russia": 314,
   "vless": 300,
   "vmess": 300,
-  "trojan": 149,
+  "trojan": 124,
   "ss": 300,
   "top": [
     {
-      "name": "🔥 TOP-1 🇰🇷 · Wi-Fi · Reality · 208ms ⭐",
+      "name": "🔥 TOP-1 🇮🇱 · Wi-Fi · Reality · 135ms ⭐",
       "proto": "vless",
-      "cc": "KR",
-      "ms": 208,
+      "cc": "IL",
+      "ms": 135,
       "tag": "Wi-Fi",
       "type": "Reality",
       "stable": true
     },
     {
-      "name": "🔥 TOP-2 🇳🇱 · Wi-Fi · VLESS · 17ms ⭐",
+      "name": "🔥 TOP-2 🇮🇱 · Wi-Fi · Reality · 131ms ⭐",
       "proto": "vless",
-      "cc": "NL",
-      "ms": 17,
-      "tag": "Wi-Fi",
-      "type": "VLESS",
-      "stable": true
-    },
-    {
-      "name": "🔥 TOP-3 🇰🇷 · Wi-Fi · Reality · 224ms ⭐",
-      "proto": "vless",
-      "cc": "KR",
-      "ms": 224,
+      "cc": "IL",
+      "ms": 131,
       "tag": "Wi-Fi",
       "type": "Reality",
       "stable": true
     },
     {
-      "name": "🔥 TOP-4 🇰🇷 · Wi-Fi · Reality · 224ms ⭐",
+      "name": "🔥 TOP-3 🇮🇱 · Wi-Fi · Reality · 135ms ⭐",
       "proto": "vless",
-      "cc": "KR",
-      "ms": 224,
+      "cc": "IL",
+      "ms": 135,
       "tag": "Wi-Fi",
       "type": "Reality",
       "stable": true
     },
     {
-      "name": "🔥 TOP-5 🇰🇷 · Wi-Fi · Reality · 233ms ⭐",
-      "proto": "vless",
-      "cc": "KR",
-      "ms": 233,
-      "tag": "Wi-Fi",
-      "type": "Reality",
-      "stable": true
-    },
-    {
-      "name": "🔥 TOP-6 🇰🇷 · Wi-Fi · Reality · 233ms ⭐",
-      "proto": "vless",
-      "cc": "KR",
-      "ms": 233,
-      "tag": "Wi-Fi",
-      "type": "Reality",
-      "stable": true
-    },
-    {
-      "name": "🔥 TOP-7 🇰🇷 · Wi-Fi · Reality · 248ms ⭐",
-      "proto": "vless",
-      "cc": "KR",
-      "ms": 248,
-      "tag": "Wi-Fi",
-      "type": "Reality",
-      "stable": true
-    },
-    {
-      "name": "🔥 TOP-8 🇳🇱 · Wi-Fi · VLESS · 73ms ⭐",
-      "proto": "vless",
-      "cc": "NL",
-      "ms": 73,
-      "tag": "Wi-Fi",
-      "type": "VLESS",
-      "stable": true
-    },
-    {
-      "name": "🔥 TOP-9 🇰🇷 · Wi-Fi · Reality · 247ms ⭐",
-      "proto": "vless",
-      "cc": "KR",
-      "ms": 247,
-      "tag": "Wi-Fi",
-      "type": "Reality",
-      "stable": true
-    },
-    {
-      "name": "🔥 TOP-10 🇷🇺 · Wi-Fi · VLESS · 122ms ⭐",
+      "name": "🔥 TOP-4 🇷🇺 · Wi-Fi · VLESS · 125ms ⭐",
       "proto": "vless",
       "cc": "RU",
-      "ms": 122,
+      "ms": 125,
       "tag": "Wi-Fi",
       "type": "VLESS",
+      "stable": true
+    },
+    {
+      "name": "🔥 TOP-5 🇺🇸 · Wi-Fi · VLESS · 5ms ⭐",
+      "proto": "vless",
+      "cc": "US",
+      "ms": 5,
+      "tag": "Wi-Fi",
+      "type": "VLESS",
+      "stable": true
+    },
+    {
+      "name": "🔥 TOP-6 🇰🇷 · Wi-Fi · Reality · 433ms ⭐",
+      "proto": "vless",
+      "cc": "KR",
+      "ms": 433,
+      "tag": "Wi-Fi",
+      "type": "Reality",
+      "stable": true
+    },
+    {
+      "name": "🔥 TOP-7 🇰🇷 · Wi-Fi · Reality · 435ms ⭐",
+      "proto": "vless",
+      "cc": "KR",
+      "ms": 435,
+      "tag": "Wi-Fi",
+      "type": "Reality",
+      "stable": true
+    },
+    {
+      "name": "🔥 TOP-8 🇰🇷 · Wi-Fi · Reality · 431ms ⭐",
+      "proto": "vless",
+      "cc": "KR",
+      "ms": 431,
+      "tag": "Wi-Fi",
+      "type": "Reality",
+      "stable": true
+    },
+    {
+      "name": "🔥 TOP-9 🇰🇷 · Wi-Fi · Reality · 429ms ⭐",
+      "proto": "vless",
+      "cc": "KR",
+      "ms": 429,
+      "tag": "Wi-Fi",
+      "type": "Reality",
+      "stable": true
+    },
+    {
+      "name": "🔥 TOP-10 🇰🇷 · Wi-Fi · Reality · 433ms ⭐",
+      "proto": "vless",
+      "cc": "KR",
+      "ms": 433,
+      "tag": "Wi-Fi",
+      "type": "Reality",
       "stable": true
     }
   ],
-  "working": 894,
+  "working": 278,
   "openvpn": 30,
-  "updated": "28.12.2026 15:24 МСК"
+  "updated": "29.12.2026 01:57 МСК"
 }
