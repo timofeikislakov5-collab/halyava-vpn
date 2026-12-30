@@ -1,107 +1,107 @@
 {
   "all": 500,
-  "russia_white": 21,
-  "russia_mobile": 58,
-  "russia_wifi": 140,
-  "russia_reserve": 12,
-  "russia": 231,
+  "russia_white": 46,
+  "russia_mobile": 95,
+  "russia_wifi": 68,
+  "russia_reserve": 25,
+  "russia": 234,
   "vless": 300,
   "vmess": 300,
-  "trojan": 104,
+  "trojan": 114,
   "ss": 300,
   "top": [
     {
-      "name": "🔥 TOP-1 🇮🇱 · Wi-Fi · Reality · 179ms ⭐",
-      "proto": "vless",
-      "cc": "IL",
-      "ms": 179,
-      "tag": "Wi-Fi",
-      "type": "Reality",
-      "stable": true
-    },
-    {
-      "name": "🔥 TOP-2 🇮🇱 · Wi-Fi · Reality · 186ms ⭐",
-      "proto": "vless",
-      "cc": "IL",
-      "ms": 186,
-      "tag": "Wi-Fi",
-      "type": "Reality",
-      "stable": true
-    },
-    {
-      "name": "🔥 TOP-3 🇮🇱 · Wi-Fi · Reality · 178ms ⭐",
-      "proto": "vless",
-      "cc": "IL",
-      "ms": 178,
-      "tag": "Wi-Fi",
-      "type": "Reality",
-      "stable": true
-    },
-    {
-      "name": "🔥 TOP-4 🇺🇸 · Wi-Fi · VLESS · 49ms ⭐",
+      "name": "🔥 TOP-1 🇺🇸 · Wi-Fi · VLESS · 42ms ⭐",
       "proto": "vless",
       "cc": "US",
-      "ms": 49,
+      "ms": 42,
       "tag": "Wi-Fi",
       "type": "VLESS",
       "stable": true
     },
     {
-      "name": "🔥 TOP-5 🇮🇱 · Wi-Fi · Reality · 166ms ⭐",
+      "name": "🔥 TOP-2 🇺🇸 · Wi-Fi · VLESS · 77ms ⭐",
       "proto": "vless",
-      "cc": "IL",
-      "ms": 166,
+      "cc": "US",
+      "ms": 77,
       "tag": "Wi-Fi",
-      "type": "Reality",
+      "type": "VLESS",
       "stable": true
     },
     {
-      "name": "🔥 TOP-6 🇮🇱 · Wi-Fi · Reality · 182ms ⭐",
+      "name": "🔥 TOP-3 🇺🇸 · Wi-Fi · VLESS · 42ms ⭐",
       "proto": "vless",
-      "cc": "IL",
+      "cc": "US",
+      "ms": 42,
+      "tag": "Wi-Fi",
+      "type": "VLESS",
+      "stable": true
+    },
+    {
+      "name": "🔥 TOP-4 🇺🇸 · Wi-Fi · VLESS · 62ms ⭐",
+      "proto": "vless",
+      "cc": "US",
+      "ms": 62,
+      "tag": "Wi-Fi",
+      "type": "VLESS",
+      "stable": true
+    },
+    {
+      "name": "🔥 TOP-5 🇺🇸 · Mobile · VLESS · 151ms ⭐",
+      "proto": "vless",
+      "cc": "US",
+      "ms": 151,
+      "tag": "Mobile",
+      "type": "VLESS",
+      "stable": true
+    },
+    {
+      "name": "🔥 TOP-6 🇺🇸 · Mobile · VLESS · 182ms ⭐",
+      "proto": "vless",
+      "cc": "US",
       "ms": 182,
-      "tag": "Wi-Fi",
-      "type": "Reality",
-      "stable": true
-    },
-    {
-      "name": "🔥 TOP-7 🇺🇸 · Wi-Fi · VLESS · 34ms ⭐",
-      "proto": "vless",
-      "cc": "US",
-      "ms": 34,
-      "tag": "Wi-Fi",
+      "tag": "Mobile",
       "type": "VLESS",
       "stable": true
     },
     {
-      "name": "🔥 TOP-8 🇮🇱 · Wi-Fi · Reality · 166ms",
+      "name": "🔥 TOP-7 🇺🇸 · Mobile · VLESS · 11ms",
       "proto": "vless",
-      "cc": "IL",
-      "ms": 166,
-      "tag": "Wi-Fi",
+      "cc": "US",
+      "ms": 11,
+      "tag": "Mobile",
+      "type": "VLESS",
+      "stable": false
+    },
+    {
+      "name": "🔥 TOP-8 🇺🇸 · Mobile · VLESS · 12ms",
+      "proto": "vless",
+      "cc": "US",
+      "ms": 12,
+      "tag": "Mobile",
+      "type": "VLESS",
+      "stable": false
+    },
+    {
+      "name": "🔥 TOP-9 🇷🇺 · Whitelist · Reality · 172ms",
+      "proto": "vless",
+      "cc": "RU",
+      "ms": 172,
+      "tag": "Whitelist",
       "type": "Reality",
       "stable": false
     },
     {
-      "name": "🔥 TOP-9 🇩🇪 · Mobile · VLESS · 6ms ⭐",
+      "name": "🔥 TOP-10 🇷🇺 · Whitelist · Reality · 174ms",
       "proto": "vless",
-      "cc": "DE",
-      "ms": 6,
-      "tag": "Mobile",
-      "type": "VLESS",
-      "stable": true
-    },
-    {
-      "name": "🔥 TOP-10 🇩🇪 · Mobile · VLESS · 13ms ⭐",
-      "proto": "vless",
-      "cc": "DE",
-      "ms": 13,
-      "tag": "Mobile",
-      "type": "VLESS",
-      "stable": true
+      "cc": "RU",
+      "ms": 174,
+      "tag": "Whitelist",
+      "type": "Reality",
+      "stable": false
     }
   ],
-  "working": 208,
+  "working": 196,
   "openvpn": 30,
-  "updated": "30.12.2026 20:17 МСК"
+  "updated": "31.12.2026 02:59 МСК"
 }
